@@ -1,0 +1,15 @@
+# OpenPredictors | Independent OPP Weather Provider
+
+> Test Open Prediction Protocol (OPP) v0.1.0 on loopback. The server returns a fixed probability of 0.42. It has no live weather feed or measured forecast skill.
+
+## Test a consumer
+
+- [First request with Node.js and curl](https://github.com/making-mike/opp-independent-weather-provider#first-request-for-ai-agents) — read the local Agent Card and call predictions.request.
+- [Provider source](https://raw.githubusercontent.com/making-mike/opp-independent-weather-provider/main/server.mjs) — a standalone HTTP implementation without the reference SDK.
+- [Interface checks](https://github.com/making-mike/opp-independent-weather-provider/actions/workflows/opp-conformance.yml) — check whether the implementation meets the upstream HTTP tests.
+
+## Build a provider
+
+- [Apache License 2.0](https://raw.githubusercontent.com/making-mike/opp-independent-weather-provider/main/LICENSE) — commercial use of the example code is allowed under these terms. Check live data rights separately.
+- [Protocol and schemas](https://raw.githubusercontent.com/making-mike/Open-Prediction-Protocol/main/llms.txt) — find the separate specification, reference SDK and evaluation examples.
+- [Forecast evaluation worksheet](https://raw.githubusercontent.com/making-mike/Open-Prediction-Protocol/main/docs/forecast-evaluation.md) — compare a real forecast with information the consumer already has.
